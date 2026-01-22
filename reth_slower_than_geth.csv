@@ -1,0 +1,6 @@
+Opcode,Time_Usage_Ratio_Reth_over_Geth
+CALLDATACOPY,10.59
+SSTORE,9.61
+MULMOD,8.69
+SELFDESTRUCT,6.93
+EXP,6.91
